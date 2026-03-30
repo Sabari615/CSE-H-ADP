@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<head>
+    <title>LOGIN FORM</title>
+    <style>
+        body
+        {
+            
+            background-color:aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            
+        }
+        .login-container
+        {
+            background: white;
+            padding: 100px;
+            border-radius: 10px;
+            width:300px;
+            text-align: center;
+            
+        }
+        .input-box
+        {
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            
+        }
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            background:green;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .extra-links a {
+            text-decoration: none;
+            color: #4facfe;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="login-container">
+        <h2>LOGIN</h2>
+        <form>
+            <div class="input-box">
+                <input type="text" placeholder="Username"required>
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="Password"required>
+            </div>
+            <button type="submit"class="login-btn">Login</button>
+        </form>
+        <div class="extra-links">
+        <p><a href="#">Forgot Password?</a></p>
+    </div>
+    </div>
+</body>
+</html>
